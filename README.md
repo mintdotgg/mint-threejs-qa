@@ -9,6 +9,7 @@ The skills can run your project's build and test commands. With your approval, t
 Source skills are from [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills/tree/de7af448ee6f90ab54c53b6a18d58581bbc56a90). For examples to explore, see [Mint Playground's Three.js examples](https://play.mint.gg/threejs-examples).
 ## Related Mint 3D tools & docs
 
+- **AI 3D Model Generator Comparison (Dec 2026):** [Best AI 3D model generator right now](https://mint.gg/best-ai-3d-model-generators) · [Meshy vs Tripo vs Rodin vs Hunyuan3D vs Mint Modeler](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d)
 - **Connect Mint MCP in Claude Code:** [docs.mint.gg/integrations/claude-code](https://docs.mint.gg/integrations/claude-code) · [All MCP clients](https://docs.mint.gg/integrations/mcp)
 - **Three.js 3D models guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [Reduce GLB polygon count](https://docs.mint.gg/guides/reduce-glb-polygon-count)
 - **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Web Product Prompts](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)

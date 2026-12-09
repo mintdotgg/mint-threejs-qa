@@ -11,4 +11,5 @@ Source skills are from [Mint Three.js Skills](https://github.com/mintdotgg/mint-
 
 - **Connect Mint MCP in Claude Code:** [docs.mint.gg/integrations/claude-code](https://docs.mint.gg/integrations/claude-code) · [All MCP clients](https://docs.mint.gg/integrations/mcp)
 - **Three.js 3D models guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [Reduce GLB polygon count](https://docs.mint.gg/guides/reduce-glb-polygon-count)
+- **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Web Product Prompts](https://mint.gg/prompts/threejs-web-product-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
 - **Free CC0 GLB 3D models (no account needed):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-mint-threejs-qa)
